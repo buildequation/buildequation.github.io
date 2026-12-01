@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Equation</title>
+<meta name="description" content="Engineering, solved. The math behind how things are built. New explainers every week.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#081e38; --navy2:#0d2a4c; --yellow:#ffc53d; --white:#ffffff; --muted:#b9c6d8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:Inter,system-ui,sans-serif; color:var(--white); background:var(--navy);
+         background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                          linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+         background-size:40px 40px; min-height:100vh; display:flex; flex-direction:column; }
+  main { flex:1; max-width:720px; margin:0 auto; padding:72px 16px 40px; text-align:center; }
+  .logo { width:120px; height:120px; margin:0 auto 28px; }
+  h1 { font-weight:900; font-size:clamp(36px,8vw,56px); letter-spacing:.02em; }
+  h1 span { color:var(--yellow); }
+  .tag { color:var(--yellow); font-weight:600; letter-spacing:.25em; text-transform:uppercase; font-size:14px; margin-top:8px; }
+  p.lead { color:var(--muted); font-size:18px; line-height:1.6; margin:28px auto 36px; max-width:520px; }
+  .links { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+  .links a { color:var(--navy); background:var(--yellow); text-decoration:none; font-weight:600;
+             padding:12px 22px; border-radius:999px; min-width:140px; }
+  .links a:hover { background:var(--white); }
+  .contact { margin-top:40px; color:var(--muted); font-size:15px; }
+  .contact a { color:var(--white); }
+  footer { text-align:center; padding:24px 16px; color:var(--muted); font-size:13px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <svg class="logo" viewBox="0 0 120 120" aria-label="Build Equation logo">
+    <rect x="6" y="6" width="108" height="108" fill="none" stroke="#ffc53d" stroke-width="8"/>
+    <text x="60" y="76" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="900" font-size="40" fill="#ffc53d">B=E</text>
+  </svg>
+  <h1>BUILD <span>EQUATION</span></h1>
+  <div class="tag">Engineering, solved.</div>
+  <p class="lead">The math behind how things are built. Short, clear videos on why everyday tools, machines and structures are designed the way they are. New explainers every week.</p>
+  <div class="links">
+    <a href="https://www.youtube.com/@buildequation">YouTube</a>
+    <a href="https://www.instagram.com/buildequation">Instagram</a>
+    <a href="https://www.tiktok.com/@buildequation">TikTok</a>
+    <a href="https://www.facebook.com/buildequation">Facebook</a>
+  </div>
+  <p class="contact">Business and sponsorship inquiries: <a href="mailto:buildequation@gmail.com">buildequation@gmail.com</a></p>
+</main>
+<footer>&copy; Build Equation &middot; <a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
