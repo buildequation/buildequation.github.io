@@ -3,8 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work with us | Build Equation</title>
-<meta name="description" content="Short, accurate explainer videos for engineering and manufacturing. Ask for a free 30-second sample.">
+<title>3D product videos | Build Equation</title>
+<meta name="description" content="Short 3D videos that show customers what happens inside your product. One 45-60 second video, vertical and wide, with two rounds of changes.">
+<meta property="og:title" content="3D product videos | Build Equation">
+<meta property="og:description" content="Short 3D videos that show customers what happens inside your product.">
+<meta property="og:image" content="https://buildequation.com/media/work-stand-poster-wide.jpg">
+<meta property="og:url" content="https://buildequation.com/work.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&display=swap" rel="stylesheet">
 <style>
@@ -14,63 +18,139 @@
          background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
                           linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
          background-size:40px 40px; min-height:100vh; display:flex; flex-direction:column; }
-  main { flex:1; width:100%; max-width:820px; margin:0 auto; padding:56px 16px 40px; }
-  .brand { display:block; text-align:center; color:var(--yellow); font-weight:900; letter-spacing:.12em; text-decoration:none; margin-bottom:36px; }
-  h1 { font-weight:900; font-size:clamp(30px,6vw,46px); line-height:1.15; text-align:center; }
+  main { flex:1; width:100%; max-width:980px; margin:0 auto; padding:48px 16px 40px; }
+  a { color:var(--white); }
+  a:focus-visible, summary:focus-visible, video:focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+  .brand { display:block; text-align:center; color:var(--yellow); font-weight:900; letter-spacing:.12em; text-decoration:none; margin-bottom:32px; }
+  h1 { font-weight:900; font-size:clamp(32px,6vw,52px); line-height:1.1; text-align:center; text-wrap:balance; }
   h1 span { color:var(--yellow); }
-  p.lead { color:var(--muted); font-size:18px; line-height:1.6; margin:20px auto 0; max-width:620px; text-align:center; }
-  h2 { color:var(--yellow); font-size:14px; letter-spacing:.2em; text-transform:uppercase; margin:48px 0 16px; text-align:center; }
-  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
-  .step { background:var(--navy2); border:1px solid rgba(255,255,255,.12); border-radius:12px; padding:20px; }
-  .step b { color:var(--yellow); font-size:28px; display:block; margin-bottom:6px; }
-  .step p { color:var(--muted); line-height:1.5; }
-  .for { color:var(--muted); line-height:1.7; text-align:center; max-width:620px; margin:0 auto; }
-  .videos { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; max-width:640px; margin:0 auto; }
+  p.lead { color:var(--muted); font-size:18px; line-height:1.6; margin:18px auto 0; max-width:620px; text-align:center; text-wrap:balance; }
+  h2 { font-weight:900; font-size:clamp(24px,4vw,32px); line-height:1.2; margin:72px 0 20px; text-align:center; text-wrap:balance; }
+  .btn { display:inline-block; color:var(--navy); background:var(--yellow); text-decoration:none; font-weight:600; font-size:17px; padding:15px 28px; border-radius:999px; }
+  .btn:hover { background:var(--white); }
+  .center { text-align:center; margin-top:26px; }
+
+  .sample { margin-top:44px; }
+  .players { display:grid; grid-template-columns:316fr 100fr; gap:14px; align-items:start; }
+  .players video { display:block; width:100%; height:auto; background:#000; border-radius:12px; }
+  .players .w video { aspect-ratio:16/9; }
+  .players .v video { aspect-ratio:9/16; }
+  .cap { color:var(--muted); font-size:14px; margin-top:8px; }
+  .madeup { background:var(--navy2); border-left:4px solid var(--yellow); border-radius:0 10px 10px 0; padding:14px 18px; margin-bottom:14px; line-height:1.5; }
+  .madeup b { color:var(--yellow); }
+  details { margin-top:16px; color:var(--muted); line-height:1.65; }
+  summary { cursor:pointer; color:var(--white); font-weight:600; padding:6px 0; }
+  details p { max-width:720px; margin-top:8px; }
+
+  .offer { display:grid; grid-template-columns:1.25fr 1fr; background:var(--navy2); border:1px solid rgba(255,255,255,.12); border-radius:16px; overflow:hidden; }
+  .offer > div { padding:28px; }
+  .offer h3 { font-size:20px; margin-bottom:14px; }
+  .offer ul { list-style:none; display:grid; gap:11px; color:var(--muted); line-height:1.5; }
+  .offer li { padding-left:26px; position:relative; }
+  .offer li::before { content:""; position:absolute; left:3px; top:.35em; width:6px; height:11px; border:solid var(--yellow); border-width:0 3px 3px 0; transform:rotate(45deg); }
+  .offer li b { color:var(--white); font-weight:600; }
+  .terms { background:var(--yellow); color:var(--navy); display:grid; gap:22px; align-content:center; }
+  .terms strong { display:block; font-weight:900; font-size:clamp(28px,4.4vw,40px); line-height:1.1; margin:2px 0 4px; }
+  .terms p { line-height:1.5; font-size:15px; }
+  .terms .k { font-weight:600; font-size:16px; }
+
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; list-style:none; counter-reset:s; }
+  .steps li { counter-increment:s; border-top:4px solid var(--yellow); padding-top:14px; color:var(--muted); line-height:1.55; }
+  .steps li::before { content:counter(s); display:block; color:var(--yellow); font-weight:900; font-size:28px; line-height:1; margin-bottom:8px; }
+  .steps b { display:block; color:var(--white); font-weight:600; margin-bottom:4px; }
+  .text { color:var(--muted); line-height:1.7; text-align:center; max-width:660px; margin:0 auto; text-wrap:pretty; }
+  .videos { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:640px; margin:22px auto 0; }
   .videos div { position:relative; aspect-ratio:9/16; background:var(--navy2); border-radius:12px; overflow:hidden; }
   .videos iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
-  .about { color:var(--muted); line-height:1.7; max-width:620px; margin:0 auto; text-align:center; }
-  .cta { text-align:center; margin-top:48px; }
-  .cta a.btn { display:inline-block; color:var(--navy); background:var(--yellow); text-decoration:none; font-weight:600;
-               padding:14px 28px; border-radius:999px; }
-  .cta a.btn:hover { background:var(--white); }
-  .cta p { color:var(--muted); margin-top:12px; font-size:15px; }
-  .flag { vertical-align:middle; margin-left:10px; border-radius:2px; }
-  footer { text-align:center; padding:24px 16px; color:var(--muted); font-size:13px; }
+  .videos p { color:var(--white); font-size:15px; line-height:1.4; margin-top:8px; text-align:center; }
+  .videos .views { display:inline-block; margin-top:6px; color:var(--yellow); font-weight:600; font-size:14px; }
+  .edu { color:var(--muted); font-size:14px; text-align:center; margin-top:20px; }
+  .cta { text-align:center; margin-top:76px; padding:40px 20px; background:var(--navy2); border-radius:16px; }
+  .cta h2 { margin:0 0 10px; }
+  .cta p { color:var(--muted); line-height:1.6; margin-bottom:22px; }
+  .cta .addr { margin:16px 0 0; font-size:15px; }
+  footer { text-align:center; padding:28px 16px; color:var(--muted); font-size:13px; line-height:1.7; }
   footer a { color:var(--muted); }
-  .fflag { width:19px; height:10px; margin:0 4px 0 6px; }
+  @media (max-width:760px) {
+    .offer { grid-template-columns:1fr; }
+    .steps { grid-template-columns:1fr 1fr; gap:24px 16px; }
+    h2 { margin-top:60px; }
+  }
+  @media (max-width:560px) {
+    .players { grid-template-columns:1fr; }
+    .players .v { width:62%; margin:6px auto 0; }
+    .steps { grid-template-columns:1fr; }
+    .videos { gap:8px; }
+    .videos p { font-size:13px; }
+    .offer > div { padding:24px 20px; }
+  }
 </style>
 </head>
 <body>
 <main>
   <a class="brand" href="index.html">BUILD EQUATION</a>
-  <h1>Short, accurate explainer videos for <span>engineering and manufacturing.</span></h1>
-  <p class="lead">We turn how your product or process works into a clear 30&ndash;60 second video in the Build Equation style, tailored to your brand. Every claim is checked against official sources.</p>
+  <h1>Show customers what happens <span>inside your product.</span></h1>
+  <p class="lead">We make short 3D videos that explain how a product works, for makers of parts, tools and equipment that a photo can't explain.</p>
+
+  <section class="sample" aria-label="Sample video">
+    <div class="madeup"><b>Made-up product.</b> We invented the QR&#8209;12 pin and &ldquo;Sample Co.&rdquo; to show our work. They aren't a real product or client.</div>
+    <div class="players">
+      <div class="w"><video controls playsinline preload="none" poster="media/work-stand-poster-wide.jpg" src="media/work-stand-sample-wide.mp4" aria-label="Sample video, wide: a made-up quick-release pin on a work stand"></video><p class="cap">Wide, for websites and meetings</p></div>
+      <div class="v"><video controls playsinline preload="none" poster="media/work-stand-poster-vertical.jpg" src="media/work-stand-sample-vertical.mp4" aria-label="Sample video, vertical: a made-up quick-release pin on a work stand"></video><p class="cap">Vertical, for phones</p></div>
+    </div>
+    <details><summary>Read the script</summary>
+      <p>This work stand changes height all day. With bolts, every change takes two wrenches. With this pin, no tools at all. Inside, a spindle runs down the middle, and a spring holds it up. The spindle pushes two steel locking elements out past the tube. Together, they're wider than the hole, so the pin can't back out. Press the button, and a groove lines up with them. They retract, and the pin slides free. Set the new height, push the pin through, and let go. The locking elements extend, and it's locked. And the load? The pin's body carries it in shear. The locking elements just keep the pin in place. The QR-12 quick-release pin. Press. Pull. Done.</p>
+    </details>
+    <p class="center"><a class="btn" href="mailto:buildequation@gmail.com?subject=Tell%20us%20about%20your%20product&amp;body=Product%20and%20web%20page%3A%0A%0AWho%20will%20watch%20the%20video%3A%0A%0AWhat%20customers%20ask%20about%20most%3A%0A%0ADo%20you%20have%20a%20CAD%20file%20(STEP%20is%20best)%3F%0A">Tell us about your product</a></p>
+  </section>
+
+  <h2>What you get</h2>
+  <div class="offer">
+    <div>
+      <h3>One 45&ndash;60 second 3D video</h3>
+      <ul>
+        <li><b>Two sizes:</b> vertical for phones and social media, wide for websites and meetings</li>
+        <li><b>Everything included:</b> script, voice, captions, music and your logo</li>
+        <li><b>Two rounds of changes</b> to the video</li>
+        <li><b>You approve the script</b> before any 3D work starts</li>
+      </ul>
+    </div>
+    <div class="terms">
+      <div><p class="k">Starting at</p><strong>$950</strong><p>per video. You get a fixed price before we start.</p></div>
+      <div><p class="k">Ready in about</p><strong>10 business days</strong><p>once we have your 50% deposit, a usable CAD file and your answers. Time waiting for your feedback isn't counted.</p></div>
+    </div>
+  </div>
 
   <h2>How it works</h2>
-  <div class="steps">
-    <div class="step"><b>1</b><p>You send us the topic and any specs you can share.</p></div>
-    <div class="step"><b>2</b><p>We send a short script for you to check.</p></div>
-    <div class="step"><b>3</b><p>We deliver the finished video, ready for your website or social media.</p></div>
-  </div>
+  <ol class="steps">
+    <li><b>Tell us about it</b>Send a link and who will watch. We'll then ask for a CAD file; STEP is best.</li>
+    <li><b>Check the script</b>We write it. You confirm every fact, number and claim.</li>
+    <li><b>Review the video</b>We build it in 3D. You send up to two rounds of changes.</li>
+    <li><b>Get your files</b>Vertical and wide, ready to post or put on your product page.</li>
+  </ol>
 
-  <h2>Who it's for</h2>
-  <p class="for">Tool and fastener makers, trade schools, contractors and suppliers.</p>
+  <h2>A good fit if the clever part is hidden</h2>
+  <p class="text">Valves, couplings, clamps, latches, quick-connects and other products that work on the inside. We make 3D animation only. We don't film people or places.</p>
 
-  <h2>Samples</h2>
+  <h2>Checked by someone who designs parts</h2>
+  <p class="text">Build Equation is run by a mechanical designer with over 10 years in CAD, tooling and manufacturing. We check that parts fit, threads match and steps happen in the right order, because your customers will notice if they don't.</p>
+
+  <h2>From our own channel</h2>
+  <p class="text">Short videos we make about everyday engineering. They have a different style from client videos.</p>
   <div class="videos">
-    <div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/uSDWwyvUzn0" title="Why do lug nuts need the star method?" allowfullscreen></iframe></div>
-    <div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/sHToRF-kHus" title="Why is a wrench head tilted?" allowfullscreen></iframe></div>
-    <div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/zWUXX9LxcdQ" title="What are water towers actually for?" allowfullscreen></iframe></div>
+    <section><div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/nOWZrFMMYjA" title="How a broken bolt comes out with no head" allowfullscreen></iframe></div><p>How a broken bolt comes out with no head<br><span class="views">Over 200,000 views across our channels in its first two days</span></p></section>
+    <section><div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/e1eyQ055pds" title="What actually holds your car in park on a hill?" allowfullscreen></iframe></div><p>What actually holds your car in park on a hill?</p></section>
+    <section><div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/Mty8dpcE0to" title="Does a sideways crowfoot change your torque?" allowfullscreen></iframe></div><p>Does a sideways crowfoot change your torque?</p></section>
   </div>
-
-  <h2>About</h2>
-  <p class="about">Build Equation is a US-based studio run by a mechanical designer with over 10 years in CAD, tooling and manufacturing, an MBA and a master's in AI for Business. Every claim in our videos is checked against official sources.</p>
+  <p class="edu">For education only. Follow the manual for your tool and vehicle.</p>
 
   <div class="cta">
-    <a class="btn" href="mailto:buildequation@gmail.com?subject=Free%20sample%20request">Ask for a free 30-second sample</a>
-    <p>buildequation@gmail.com</p>
+    <h2>What does your product do that a photo can't show?</h2>
+    <p>Send us a link and a few lines. We'll reply by email.</p>
+    <a class="btn" href="mailto:buildequation@gmail.com?subject=Tell%20us%20about%20your%20product&amp;body=Product%20and%20web%20page%3A%0A%0AWho%20will%20watch%20the%20video%3A%0A%0AWhat%20customers%20ask%20about%20most%3A%0A%0ADo%20you%20have%20a%20CAD%20file%20(STEP%20is%20best)%3F%0A">Tell us about your product</a>
+    <p class="addr">buildequation@gmail.com</p>
   </div>
 </main>
-<footer>&copy; Build Equation <svg class="flag fflag" viewBox="0 0 19 10" width="19" height="10" role="img" aria-label="United States flag"><rect width="19" height="10" fill="#fff"/><rect y="0.000" width="19" height="0.769" fill="#b22234"/><rect y="1.538" width="19" height="0.769" fill="#b22234"/><rect y="3.077" width="19" height="0.769" fill="#b22234"/><rect y="4.615" width="19" height="0.769" fill="#b22234"/><rect y="6.154" width="19" height="0.769" fill="#b22234"/><rect y="7.692" width="19" height="0.769" fill="#b22234"/><rect y="9.231" width="19" height="0.769" fill="#b22234"/><rect width="7.6" height="5.385" fill="#3c3b6e"/></svg> &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="disclaimer.html">Disclaimer</a><br>For education only. Follow the manual for your tool and vehicle.</footer>
+<footer>&copy; Build Equation &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="disclaimer.html">Disclaimer</a></footer>
 </body>
 </html>
