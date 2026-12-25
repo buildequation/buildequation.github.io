@@ -7,7 +7,7 @@
 <meta name="description" content="Short 3D videos that show customers what happens inside your product. One 45-60 second video, vertical and wide, with two rounds of changes.">
 <meta property="og:title" content="3D product videos | Build Equation">
 <meta property="og:description" content="Short 3D videos that show customers what happens inside your product.">
-<meta property="og:image" content="https://buildequation.com/media/work-stand-poster-wide.jpg">
+<meta property="og:image" content="https://buildequation.com/media/robot-leg-poster-wide.jpg">
 <meta property="og:url" content="https://buildequation.com/work.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,14 +31,28 @@
   .btn:hover { background:var(--white); }
   .center { text-align:center; margin-top:26px; }
 
-  .sample { margin-top:44px; }
-  .players { display:grid; grid-template-columns:316fr 100fr; gap:14px; align-items:start; }
-  .players video { display:block; width:100%; height:auto; background:#000; border-radius:12px; }
-  .players .w video { aspect-ratio:16/9; }
-  .players .v video { aspect-ratio:9/16; }
-  .cap { color:var(--muted); font-size:14px; margin-top:8px; }
-  .madeup { background:var(--navy2); border-left:4px solid var(--yellow); border-radius:0 10px 10px 0; padding:14px 18px; margin-bottom:14px; line-height:1.5; }
-  .madeup b { color:var(--yellow); }
+  .sample { margin-top:44px; display:grid; gap:44px; }
+  .s { display:grid; grid-template-columns:1.75fr 1fr; gap:26px; align-items:center; }
+  .play video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:#000; border-radius:12px; }
+  .play.v video { aspect-ratio:9/16; max-width:330px; margin:0 auto; }
+  .info h3 { font-weight:900; font-size:26px; line-height:1.15; margin:4px 0 10px; }
+  .info > p { color:var(--muted); line-height:1.6; }
+  .info .kind { color:var(--yellow); font-weight:600; font-size:15px; }
+  .info .credit { font-size:13px; line-height:1.55; margin-top:14px; }
+  .tog { display:flex; align-items:center; gap:8px; margin-top:16px; color:var(--muted); font-size:14px; }
+  .tog button { font:600 14px Inter,system-ui,sans-serif; min-height:44px; padding:0 18px; border-radius:999px; border:1px solid rgba(255,255,255,.35); background:transparent; color:var(--white); cursor:pointer; }
+  .tog button[aria-pressed=true] { background:var(--white); color:var(--navy); border-color:var(--white); }
+  .tog button:focus-visible { outline:3px solid var(--yellow); outline-offset:3px; }
+  .tog span { margin-left:4px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:36px; margin-top:76px; }
+  .two h2 { margin:0 0 12px; text-align:left; font-size:26px; }
+  .two p { color:var(--muted); line-height:1.7; }
+  .faq { max-width:720px; margin:0 auto; border-top:1px solid rgba(255,255,255,.18); }
+  .faq details { margin:0; padding:10px 0; border-bottom:1px solid rgba(255,255,255,.18); }
+  .faq summary { font-size:17px; padding:8px 0; }
+  .faq p { padding-bottom:8px; }
+  .chan { text-align:center; color:var(--muted); line-height:1.7; margin-top:64px; }
+  .chan b { color:var(--yellow); font-weight:600; }
   details { margin-top:16px; color:var(--muted); line-height:1.65; }
   summary { cursor:pointer; color:var(--white); font-weight:600; padding:6px 0; }
   details p { max-width:720px; margin-top:8px; }
@@ -60,12 +74,6 @@
   .steps li::before { content:counter(s); display:block; color:var(--yellow); font-weight:900; font-size:28px; line-height:1; margin-bottom:8px; }
   .steps b { display:block; color:var(--white); font-weight:600; margin-bottom:4px; }
   .text { color:var(--muted); line-height:1.7; text-align:center; max-width:660px; margin:0 auto; text-wrap:pretty; }
-  .videos { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:640px; margin:22px auto 0; }
-  .videos div { position:relative; aspect-ratio:9/16; background:var(--navy2); border-radius:12px; overflow:hidden; }
-  .videos iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
-  .videos p { color:var(--white); font-size:15px; line-height:1.4; margin-top:8px; text-align:center; }
-  .videos .views { display:inline-block; margin-top:6px; color:var(--yellow); font-weight:600; font-size:14px; }
-  .edu { color:var(--muted); font-size:14px; text-align:center; margin-top:20px; }
   .cta { text-align:center; margin-top:76px; padding:40px 20px; background:var(--navy2); border-radius:16px; }
   .cta h2 { margin:0 0 10px; }
   .cta p { color:var(--muted); line-height:1.6; margin-bottom:22px; }
@@ -73,18 +81,16 @@
   footer { text-align:center; padding:28px 16px; color:var(--muted); font-size:13px; line-height:1.7; }
   footer a { color:var(--muted); }
   @media (max-width:760px) {
-    .offer { grid-template-columns:1fr; }
+    .offer, .s, .two { grid-template-columns:1fr; }
+    .s { gap:16px; }
     .steps { grid-template-columns:1fr 1fr; gap:24px 16px; }
     h2 { margin-top:60px; }
   }
   @media (max-width:560px) {
-    .players { grid-template-columns:1fr; }
-    .players .v { width:62%; margin:6px auto 0; }
     .steps { grid-template-columns:1fr; }
-    .videos { gap:8px; }
-    .videos p { font-size:13px; }
     .offer > div { padding:24px 20px; }
   }
+  .flag { display:inline-block; vertical-align:-1px; margin:0 8px; }
 </style>
 </head>
 <body>
@@ -93,15 +99,29 @@
   <h1>Show customers what happens <span>inside your product.</span></h1>
   <p class="lead">We make short 3D videos that explain how a product works, for makers of parts, tools and equipment that a photo can't explain.</p>
 
-  <section class="sample" aria-label="Sample video">
-    <div class="madeup"><b>Made-up product.</b> We invented the QR&#8209;12 pin and &ldquo;Sample Co.&rdquo; to show our work. They aren't a real product or client.</div>
-    <div class="players">
-      <div class="w"><video controls playsinline preload="none" poster="media/work-stand-poster-wide.jpg" src="media/work-stand-sample-wide.mp4" aria-label="Sample video, wide: a made-up quick-release pin on a work stand"></video><p class="cap">Wide, for websites and meetings</p></div>
-      <div class="v"><video controls playsinline preload="none" poster="media/work-stand-poster-vertical.jpg" src="media/work-stand-sample-vertical.mp4" aria-label="Sample video, vertical: a made-up quick-release pin on a work stand"></video><p class="cap">Vertical, for phones</p></div>
-    </div>
-    <details><summary>Read the script</summary>
+  <section class="sample" aria-label="Sample videos">
+    <article class="s">
+      <div class="play" data-n="robot-leg"><video controls playsinline preload="none" poster="media/robot-leg-poster-wide.jpg" src="media/robot-leg-sample-wide.mp4" aria-label="Robot leg drive sample video"></video></div>
+      <div class="info">
+        <p class="kind">Open-source design</p>
+        <h3>Robot leg drive</h3>
+        <p>One small motor swings this robot's leg to the side. The video opens the unit and follows the motion through both belts. We worked from the project's own CAD files.</p>
+        <div class="tog" role="group" aria-label="Video size"><button type="button" aria-pressed="true" data-v="wide">Wide</button><button type="button" aria-pressed="false" data-v="vertical">Vertical</button><span>30 seconds</span></div>
+        <p class="credit">Sample made from an open-source design. Copyright (c) 2019-2021, Max Planck Gesellschaft and New York University. BSD 3-Clause License. Not affiliated with or endorsed by them. <a href="licenses.html">Read the license</a></p>
+      </div>
+    </article>
+    <article class="s">
+      <div class="play" data-n="work-stand"><video controls playsinline preload="none" poster="media/work-stand-poster-wide.jpg" src="media/work-stand-sample-wide.mp4" aria-label="Quick-release pin sample video"></video></div>
+      <div class="info">
+        <p class="kind">Made-up product</p>
+        <h3>Quick-release pin</h3>
+        <p>How a pin holds a work stand and lets go with one press. We invented the QR&#8209;12 pin and &ldquo;Sample Co.&rdquo; to show our work. They aren't a real product or client.</p>
+        <div class="tog" role="group" aria-label="Video size"><button type="button" aria-pressed="true" data-v="wide">Wide</button><button type="button" aria-pressed="false" data-v="vertical">Vertical</button><span>48 seconds</span></div>
+        <details><summary>Read the script</summary>
       <p>This work stand changes height all day. With bolts, every change takes two wrenches. With this pin, no tools at all. Inside, a spindle runs down the middle, and a spring holds it up. The spindle pushes two steel locking elements out past the tube. Together, they're wider than the hole, so the pin can't back out. Press the button, and a groove lines up with them. They retract, and the pin slides free. Set the new height, push the pin through, and let go. The locking elements extend, and it's locked. And the load? The pin's body carries it in shear. The locking elements just keep the pin in place. The QR-12 quick-release pin. Press. Pull. Done.</p>
     </details>
+      </div>
+    </article>
     <p class="center"><a class="btn" href="mailto:buildequation@gmail.com?subject=Tell%20us%20about%20your%20product&amp;body=Product%20and%20web%20page%3A%0A%0AWho%20will%20watch%20the%20video%3A%0A%0AWhat%20customers%20ask%20about%20most%3A%0A%0ADo%20you%20have%20a%20CAD%20file%20(STEP%20is%20best)%3F%0A">Tell us about your product</a></p>
   </section>
 
@@ -117,7 +137,7 @@
       </ul>
     </div>
     <div class="terms">
-      <div><p class="k">Starting at</p><strong>$950</strong><p>per video. You get a fixed price before we start.</p></div>
+      <div><p class="k">Starting at</p><strong>$950</strong><p>per video. Products with many parts cost more. We check your file, then give you a fixed price before we start.</p></div>
       <div><p class="k">Ready in about</p><strong>10 business days</strong><p>once we have your 50% deposit, a usable CAD file and your answers. Time waiting for your feedback isn't counted.</p></div>
     </div>
   </div>
@@ -130,20 +150,20 @@
     <li><b>Get your files</b>Vertical and wide, ready to post or put on your product page.</li>
   </ol>
 
-  <h2>A good fit if the clever part is hidden</h2>
-  <p class="text">Valves, couplings, clamps, latches, quick-connects and other products that work on the inside. We make 3D animation only. We don't film people or places.</p>
-
-  <h2>Checked by someone who designs parts</h2>
-  <p class="text">Build Equation is run by a mechanical designer with over 10 years in CAD, tooling and manufacturing. We check that parts fit, threads match and steps happen in the right order, because your customers will notice if they don't.</p>
-
-  <h2>From our own channel</h2>
-  <p class="text">Short videos we make about everyday engineering. They have a different style from client videos.</p>
-  <div class="videos">
-    <section><div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/nOWZrFMMYjA" title="How a broken bolt comes out with no head" allowfullscreen></iframe></div><p>How a broken bolt comes out with no head<br><span class="views">Over 200,000 views across our channels in its first two days</span></p></section>
-    <section><div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/e1eyQ055pds" title="What actually holds your car in park on a hill?" allowfullscreen></iframe></div><p>What actually holds your car in park on a hill?</p></section>
-    <section><div><iframe loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/Mty8dpcE0to" title="Does a sideways crowfoot change your torque?" allowfullscreen></iframe></div><p>Does a sideways crowfoot change your torque?</p></section>
+  <div class="two">
+    <section><h2>A good fit if the clever part is hidden</h2><p>Valves, couplings, clamps, latches, quick-connects and other products that work on the inside. We make 3D animation only. We don't film people or places.</p></section>
+    <section><h2>Checked by someone who designs parts</h2><p>Build Equation is run by a mechanical designer with over 10 years in CAD, tooling and manufacturing. We check that parts fit, threads match and steps happen in the right order, because your customers will notice if they don't.</p></section>
   </div>
-  <p class="edu">For education only. Follow the manual for your tool and vehicle.</p>
+
+  <h2>Questions companies ask</h2>
+  <div class="faq">
+    <details><summary>What if we don't have a CAD file?</summary><p>Tell us what you do have, such as drawings or photos. We'll tell you if we can work from it before you pay anything.</p></details>
+    <details><summary>Who owns the video?</summary><p>You do, once it's paid in full. We keep our tools, 3D scenes and working files.</p></details>
+    <details><summary>Do you use AI?</summary><p>Yes. AI tools help us read CAD files, build the 3D scenes, draft the script and make the voice. A person with engineering experience checks the work, and you confirm the facts. Your CAD file is opened in Claude, an AI service that runs in the cloud. If your company doesn't allow that, tell us before you send anything.</p></details>
+    <details><summary>Will you show our video to other people?</summary><p>Only if you say yes in writing.</p></details>
+  </div>
+
+  <p class="chan">We also run an engineering channel. Our broken bolt video had <b>over 250,000 views across our channels in its first two days</b>. <a href="index.html#channel">See the channel</a></p>
 
   <div class="cta">
     <h2>What does your product do that a photo can't show?</h2>
@@ -152,6 +172,10 @@
     <p class="addr">buildequation@gmail.com</p>
   </div>
 </main>
-<footer>&copy; Build Equation &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="disclaimer.html">Disclaimer</a></footer>
+<footer>&copy; Build Equation &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="licenses.html">Licenses</a><img class="flag" src="flag-us.svg" alt="American flag" width="23" height="12"></footer>
+<script>
+document.querySelectorAll('.s').forEach(s=>{const p=s.querySelector('.play'),v=p.querySelector('video'),b=[...s.querySelectorAll('.tog button')];
+b.forEach(x=>x.addEventListener('click',()=>{const k=x.dataset.v;b.forEach(y=>y.setAttribute('aria-pressed',y===x));p.classList.toggle('v',k==='vertical');v.poster='media/'+p.dataset.n+'-poster-'+k+'.jpg';v.src='media/'+p.dataset.n+'-sample-'+k+'.mp4'}))});
+</script>
 </body>
 </html>
